@@ -1,4 +1,3 @@
-Welcome to the IoT-SPIT wiki!
 
 ## Task 1: Install Minicom on Linux and send a text message using its CLI to another number (following GSM modem and AT commands)
 * To install Minicom on an Ubuntu machine type the following on the terminal 
