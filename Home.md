@@ -22,9 +22,9 @@ Welcome to the IoT-SPIT wiki!
 
 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
+| AT Command    | Use           | Output |
+| :------------- |:-------------:| :-----|
+| AT   | To check if Minicom is responding | OK |
+| AT+CMGF=1| To set the module to message mode      |  OK |
+| AT+CMSQ=? |  To check signal quality     |  +CSQ:26,0 (26 is good signal strength, 31beingthe best ) |
+|AT+CMGS=”<number>” |To send a message to the entered number|OK > ”Enter your message here  ”|
